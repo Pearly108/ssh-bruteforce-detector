@@ -1,0 +1,9 @@
+Dec 19 10:01:02 server sshd[1021]: Failed password for root from 192.168.1.50 port 51234 ssh2
+Dec 19 10:01:05 server sshd[1022]: Failed password for root from 192.168.1.50 port 51235 ssh2
+Dec 19 10:01:08 server sshd[1023]: Failed password for admin from 192.168.1.50 port 51236 ssh2
+Dec 19 10:01:12 server sshd[1024]: Failed password for root from 192.168.1.50 port 51237 ssh2
+Dec 19 10:01:15 server sshd[1025]: Failed password for user from 192.168.1.50 port 51238 ssh2
+Dec 19 10:01:19 server sshd[1026]: Failed password for root from 192.168.1.50 port 51239 ssh2
+Dec 19 10:02:10 server sshd[1027]: Accepted password for alice from 10.0.0.5 port 49812 ssh2
+Dec 19 10:03:01 server sshd[1028]: Failed password for guest from 203.0.113.9 port 44110 ssh2
+Dec 19 10:03:09 server sshd[1029]: Failed password for guest from 203.0.113.9 port 44111 ssh2
